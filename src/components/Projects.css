@@ -1,0 +1,29 @@
+.projects {
+  scroll-margin-top: calc(var(--nav-h) + var(--space-4));
+  padding-bottom: calc(var(--section-y) + var(--space-4));
+}
+
+.projects__inner {
+  width: min(100% - (var(--gutter) * 2), 53rem);
+}
+
+.projects__heading {
+  max-width: 18ch;
+  margin-inline: auto;
+  margin-bottom: clamp(2.25rem, 5vw, 3.5rem);
+  text-align: center;
+  font-size: clamp(1.75rem, 3vw + 0.8rem, 2.5rem);
+  font-weight: 600;
+}
+
+.projects__grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-7);
+  }
+}

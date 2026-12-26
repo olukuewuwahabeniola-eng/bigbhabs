@@ -1,0 +1,20 @@
+.not-found {
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - var(--nav-h));
+  padding-block: var(--space-9);
+}
+
+.not-found h1 {
+  margin-block: var(--space-3) var(--space-4);
+}
+
+.not-found .lead {
+  margin-bottom: var(--space-6);
+}
+
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
