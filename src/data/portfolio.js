@@ -132,6 +132,8 @@ export const projects = [
     ],
     url: 'https://myagrilearn.vercel.app/',
     github: 'https://github.com/olukuewuwahabeniola-eng/Agrilearn',
+    image: '/projects/agrilearn.jpg',
+    imageAlt: 'AgriLearn homepage — educational platform for Faculty of Agriculture students',
     tone: 'moss',
   },
   {
@@ -179,6 +181,8 @@ export const projects = [
     ],
     url: 'https://surprisesphere.vercel.app/',
     github: 'https://github.com/olukuewuwahabeniola-eng/surprisesphere',
+    image: '/projects/surprisesphere.jpg',
+    imageAlt: 'SurpriseSphere storefront — fashion e-commerce homepage',
     tone: 'ember',
   },
   {
@@ -223,6 +227,8 @@ export const projects = [
     ],
     url: 'https://lagos-lux.vercel.app/',
     github: 'https://github.com/olukuewuwahabeniola-eng/lagos-lux',
+    image: '/projects/lagos-lux.jpg',
+    imageAlt: 'Lagos Lux homepage — premium furniture website',
     tone: 'slate',
   },
   {
@@ -267,6 +273,8 @@ export const projects = [
     ],
     url: 'https://lagoslux-fashion.vercel.app/',
     github: 'https://github.com/olukuewuwahabeniola-eng/luxmen',
+    image: '/projects/lagos-lux-fashion.jpg',
+    imageAlt: 'Lagos Lux Fashion homepage — men\'s kaftan fashion website',
     tone: 'gold',
   },
   {
@@ -302,6 +310,8 @@ export const projects = [
     ],
     url: 'https://neeyah-and-berries.vercel.app/',
     github: 'https://github.com/olukuewuwahabeniola-eng/Neeyah-Parfait-and-Yoghurt',
+    image: '/projects/neeyah-berries.jpg',
+    imageAlt: 'Neeyah and Berries homepage — parfait and yoghurt brand site',
     tone: 'bronze',
   },
 ]
@@ -337,6 +347,8 @@ export const projectPreviews = projects.map((project) => ({
   tagline: project.tagline,
   href: projectPath(project.id),
   tone: project.tone,
+  image: project.image,
+  imageAlt: project.imageAlt,
 }))
 
 /** Counts derived only from `projects` — no invented metrics. */

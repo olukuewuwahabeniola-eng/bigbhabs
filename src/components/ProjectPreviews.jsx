@@ -26,14 +26,26 @@ function PreviewCard({ project, inert = false }) {
             <i />
           </span>
           <div className="project-previews__screen">
-            <span className="project-previews__monogram">
-              {project.title.slice(0, 1)}
-            </span>
-            <div className="project-previews__bars">
-              <span />
-              <span />
-              <span />
-            </div>
+            {project.image ? (
+              <img
+                className="project-previews__shot"
+                src={project.image}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            ) : (
+              <>
+                <span className="project-previews__monogram">
+                  {project.title.slice(0, 1)}
+                </span>
+                <div className="project-previews__bars">
+                  <span />
+                  <span />
+                  <span />
+                </div>
+              </>
+            )}
           </div>
         </div>
 

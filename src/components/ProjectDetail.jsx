@@ -124,11 +124,21 @@ function ProjectDetail() {
                 Project cover
               </h2>
               <div
-                className={`project-detail__cover-frame project-detail__cover-frame--${project.tone}`}
+                className={`project-detail__cover-frame project-detail__cover-frame--${project.tone}${project.image ? ' project-detail__cover-frame--photo' : ''}`}
               >
-                <span className="project-detail__monogram" aria-hidden="true">
-                  {project.title.slice(0, 1)}
-                </span>
+                {project.image ? (
+                  <img
+                    className="project-detail__shot"
+                    src={project.image}
+                    alt={project.imageAlt || `${project.title} website screenshot`}
+                    loading="eager"
+                    decoding="async"
+                  />
+                ) : (
+                  <span className="project-detail__monogram" aria-hidden="true">
+                    {project.title.slice(0, 1)}
+                  </span>
+                )}
               </div>
             </motion.section>
 

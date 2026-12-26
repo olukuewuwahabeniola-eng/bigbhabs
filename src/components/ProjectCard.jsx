@@ -22,11 +22,21 @@ function ProjectCard({ project }) {
         to={detailPath}
         aria-label={`Open case study: ${project.title}`}
       >
-        <div className="project-card__media" aria-hidden="true">
+        <div className="project-card__media" aria-hidden={!project.image}>
           <div className="project-card__visual">
-            <span className="project-card__monogram">
-              {project.title.slice(0, 1)}
-            </span>
+            {project.image ? (
+              <img
+                className="project-card__shot"
+                src={project.image}
+                alt={project.imageAlt || `${project.title} website screenshot`}
+                loading="lazy"
+                decoding="async"
+              />
+            ) : (
+              <span className="project-card__monogram" aria-hidden="true">
+                {project.title.slice(0, 1)}
+              </span>
+            )}
           </div>
         </div>
       </Link>
